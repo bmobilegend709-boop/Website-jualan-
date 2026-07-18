@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+      <h1 class="title">selamat datang di</h1>
+      <p id="currentTime"></p>
+      <script src="script.js"></script>
+  </body>
+</html><!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ardan Store</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#111;
+color:white;
+}
+
+header{
+background:#25D366;
+padding:20px;
+text-align:center;
+position:sticky;
+top:0;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+padding:20px;
+}
+
+.card{
+background:#1f1f1f;
+border-radius:15px;
+overflow:hidden;
+margin-bottom:20px;
+box-shadow:0 0 10px rgba(0,0,0,.5);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.info{
+padding:15px;
+}
+
+h2{
+margin-bottom:10px;
+}
+
+.price{
+color:#00ff99;
+font-size:22px;
+font-weight:bold;
+margin:10px 0;
+}
+
+button{
+width:100%;
+padding:12px;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+margin-top:8px;
+}
+
+.buy{
+background:#2196F3;
+color:white;
+}
+
+.wa{
+background:#25D366;
+color:white;
+}
+
+.chat{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 0 10px black;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>🛒 ARDAN STORE</h1>
+<p>menyediakan kebutuhan anda</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<img src="https://via.placeholder.com/600x300" alt="Produk">
+<div class="info">
+<h2>unband WhatsApp</h2>
+<p></p>
+<div class="price">Rp50.000</div>
+<button class="buy">Beli Sekarang</button>
+<button class="wa" onclick="window.open('https://wa.me/6283874414796?text=Halo Admin, saya ingin membeli Produk 1')">Chat WhatsApp</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/600x300" alt="Produk">
+<div class="info">
+<h2>dark venom</h2>
+<p></p>
+<div class="price">Rp50.000</div>
+<button class="buy">Beli Sekarang</button>
+<button class="wa" onclick="window.open('https://wa.me/6283874414796?text=Halo Admin, saya ingin membeli Produk 2')">Chat WhatsApp</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/600x300" alt="Produk">
+<div class="info">
+<h2>surxrat</h2>
+<p></p>
+<div class="price">Rp50.000</div>
+<button class="buy">Beli Sekarang</button>
+<button class="wa" onclick="window.open('https://wa.me/6283874414796?text=Halo Admin, saya ingin membeli Produk 3')">Chat WhatsApp</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/600x300" alt="Produk">
+<div class="info">
+<h2>dark versi</h2>
+<p></p>
+<div class="price">Rp20.000</div>
+<button class="buy">Beli Sekarang</button>
+<button class="wa" onclick="window.open('https://wa.me/6283874414796?text=Halo Admin, saya ingin membeli Produk 4')">Chat WhatsApp</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/600x300" alt="Produk">
+<div class="info">
+<h2>dark verse</h2>
+<p></p>
+<div class="price">Rp50.000</div>
+<button class="buy">Beli Sekarang</button>
+<button class="wa" onclick="window.open('https://wa.me/6283874414796?text=Halo Admin, saya ingin membeli Produk 5')">Chat WhatsApp</button>
+</div>
+</div>
+
+</div>
+
+<a class="chat" href="https://wa.me/6283874414796?text=Halo Admin" target="_blank">
+💬 Chat Admin
+</a>
+
+</body>
+</html>
